@@ -1,7 +1,7 @@
+Sprite2D
 AnimationPlayer
-TextureRect
 RichTextLabel
+TextureRect
 CanvasLayer
 Timer
-Sprite2D
 Camera2D
