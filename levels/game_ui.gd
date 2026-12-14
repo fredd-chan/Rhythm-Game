@@ -17,8 +17,8 @@ func IncrementScore(incr: int):
 
 func IncrementCombo():
 	combo_count += 1
-	%ComboLabel.text = " " + str(combo_count) + "x Combo"
+	$CanvasLayer/ComboLabel.text = " " + str(combo_count) + "x Combo"
 	
 func ResetCombo():
 	combo_count = 0
-	%ComboLabel.text = ""
+	$CanvasLayer/ComboLabel.text = ""

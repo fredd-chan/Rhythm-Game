@@ -1,1 +1,6 @@
+res://objects/level_editor.tscn
+res://objects/level_editor.gd
 res://levels/game_level.tscn
+res://objects/key_listener.gd
+res://objects/signals.gd
+res://levels/game_ui.gd
